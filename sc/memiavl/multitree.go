@@ -10,10 +10,10 @@ import (
 
 	"github.com/alitto/pond"
 	"github.com/cosmos/iavl"
-	"github.com/tabilabs/tabi-db/common/errors"
-	"github.com/tabilabs/tabi-db/common/utils"
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/stream/types"
+	"github.com/facjas/tabi-db/common/errors"
+	"github.com/facjas/tabi-db/common/utils"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/stream/types"
 	"golang.org/x/exp/slices"
 )
 

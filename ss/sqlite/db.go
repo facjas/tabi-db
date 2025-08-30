@@ -12,10 +12,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	errorutils "github.com/tabilabs/tabi-db/common/errors"
-	"github.com/tabilabs/tabi-db/config"
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/ss/types"
+	errorutils "github.com/facjas/tabi-db/common/errors"
+	"github.com/facjas/tabi-db/config"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/ss/types"
 	_ "modernc.org/sqlite"
 )
 

@@ -6,8 +6,8 @@ package rocksdb
 import (
 	"bytes"
 
+	"github.com/facjas/tabi-db/ss/types"
 	"github.com/linxGnu/grocksdb"
-	"github.com/tabilabs/tabi-db/ss/types"
 )
 
 var _ types.DBIterator = (*iterator)(nil)

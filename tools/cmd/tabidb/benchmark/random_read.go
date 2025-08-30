@@ -5,11 +5,11 @@ import (
 	"io/fs"
 	"os"
 
+	"github.com/facjas/tabi-db/common/logger"
+	"github.com/facjas/tabi-db/config"
+	"github.com/facjas/tabi-db/ss"
+	"github.com/facjas/tabi-db/tools/dbbackend"
 	"github.com/spf13/cobra"
-	"github.com/tabilabs/tabi-db/common/logger"
-	"github.com/tabilabs/tabi-db/config"
-	"github.com/tabilabs/tabi-db/ss"
-	"github.com/tabilabs/tabi-db/tools/dbbackend"
 )
 
 func DBRandomReadCmd() *cobra.Command {

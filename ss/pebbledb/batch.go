@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	"github.com/cockroachdb/pebble"
-	"github.com/tabilabs/tabi-db/common/errors"
+	"github.com/facjas/tabi-db/common/errors"
 )
 
 type Batch struct {

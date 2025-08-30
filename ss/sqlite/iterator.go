@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/tabilabs/tabi-db/ss/types"
+	"github.com/facjas/tabi-db/ss/types"
 	"golang.org/x/exp/slices"
 	// _ Import to register sqlite driver with database/sql.
 	_ "modernc.org/sqlite"

@@ -5,7 +5,7 @@ import (
 	"encoding/binary"
 	"sync"
 
-	"github.com/tabilabs/tabi-db/ss/types"
+	"github.com/facjas/tabi-db/ss/types"
 )
 
 var _ HashCalculator = (*XorHashCalculator)(nil)

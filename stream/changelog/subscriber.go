@@ -3,8 +3,8 @@ package changelog
 import (
 	"fmt"
 
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/stream/types"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/stream/types"
 )
 
 var _ types.Subscriber[proto.ChangelogEntry] = (*Subscriber)(nil)

@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
+	"github.com/facjas/tabi-db/tools/utils"
 	"github.com/spf13/cobra"
-	"github.com/tabilabs/tabi-db/tools/utils"
 )
 
 func GenerateCmd() *cobra.Command {

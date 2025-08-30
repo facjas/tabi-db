@@ -4,8 +4,8 @@ import (
 	"fmt"
 
 	"github.com/cosmos/iavl"
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/ss/types"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/ss/types"
 )
 
 // Fills the db with multiple keys each with different versions

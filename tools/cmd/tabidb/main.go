@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/facjas/tabi-db/tools/cmd/tabidb/benchmark"
+	"github.com/facjas/tabi-db/tools/cmd/tabidb/operations"
 	"github.com/spf13/cobra"
-	"github.com/tabilabs/tabi-db/tools/cmd/tabidb/benchmark"
-	"github.com/tabilabs/tabi-db/tools/cmd/tabidb/operations"
 )
 
 func main() {

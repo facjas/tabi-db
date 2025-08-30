@@ -6,9 +6,9 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/facjas/tabi-db/common/logger"
+	"github.com/facjas/tabi-db/sc/memiavl"
 	"github.com/spf13/cobra"
-	"github.com/tabilabs/tabi-db/common/logger"
-	"github.com/tabilabs/tabi-db/sc/memiavl"
 )
 
 func StateSizeCmd() *cobra.Command {

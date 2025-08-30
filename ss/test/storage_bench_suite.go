@@ -9,8 +9,8 @@ import (
 	"github.com/stretchr/testify/require"
 
 	"github.com/cosmos/iavl"
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/ss/types"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/ss/types"
 )
 
 // StorageBenchSuite defines a reusable benchmark suite for all storage backends.

@@ -3,7 +3,7 @@ package memiavl
 import (
 	"errors"
 
-	"github.com/tabilabs/tabi-db/config"
+	"github.com/facjas/tabi-db/config"
 )
 
 type Options struct {

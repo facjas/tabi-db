@@ -1,4 +1,4 @@
-module github.com/tabilabs/tabi-db
+module github.com/facjas/tabi-db
 
 go 1.19
 

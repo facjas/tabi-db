@@ -3,10 +3,10 @@ package pebbledb
 import (
 	"testing"
 
+	"github.com/facjas/tabi-db/config"
+	sstest "github.com/facjas/tabi-db/ss/test"
+	"github.com/facjas/tabi-db/ss/types"
 	"github.com/stretchr/testify/suite"
-	"github.com/tabilabs/tabi-db/config"
-	sstest "github.com/tabilabs/tabi-db/ss/test"
-	"github.com/tabilabs/tabi-db/ss/types"
 )
 
 func TestStorageTestSuite(t *testing.T) {

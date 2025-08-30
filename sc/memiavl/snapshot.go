@@ -9,8 +9,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/tabilabs/tabi-db/common/errors"
-	"github.com/tabilabs/tabi-db/sc/types"
+	"github.com/facjas/tabi-db/common/errors"
+	"github.com/facjas/tabi-db/sc/types"
 )
 
 const (

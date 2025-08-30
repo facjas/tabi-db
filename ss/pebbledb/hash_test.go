@@ -9,11 +9,11 @@ import (
 
 	"github.com/cockroachdb/pebble"
 	"github.com/cosmos/iavl"
+	"github.com/facjas/tabi-db/config"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/ss/util"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/tabilabs/tabi-db/config"
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/ss/util"
 )
 
 // setupTestDB creates a temporary test database

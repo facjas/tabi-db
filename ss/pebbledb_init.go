@@ -1,10 +1,10 @@
 package ss
 
 import (
-	"github.com/tabilabs/tabi-db/common/utils"
-	"github.com/tabilabs/tabi-db/config"
-	"github.com/tabilabs/tabi-db/ss/pebbledb"
-	"github.com/tabilabs/tabi-db/ss/types"
+	"github.com/facjas/tabi-db/common/utils"
+	"github.com/facjas/tabi-db/config"
+	"github.com/facjas/tabi-db/ss/pebbledb"
+	"github.com/facjas/tabi-db/ss/types"
 )
 
 func init() {

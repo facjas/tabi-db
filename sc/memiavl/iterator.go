@@ -3,7 +3,7 @@ package memiavl
 import (
 	"bytes"
 
-	"github.com/tabilabs/tabi-db/common/utils"
+	"github.com/facjas/tabi-db/common/utils"
 	dbm "github.com/tendermint/tm-db"
 )
 

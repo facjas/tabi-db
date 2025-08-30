@@ -3,10 +3,10 @@ package operations
 import (
 	"fmt"
 
+	"github.com/facjas/tabi-db/common/logger"
+	"github.com/facjas/tabi-db/sc/memiavl"
+	"github.com/facjas/tabi-db/tools/utils"
 	"github.com/spf13/cobra"
-	"github.com/tabilabs/tabi-db/common/logger"
-	"github.com/tabilabs/tabi-db/sc/memiavl"
-	"github.com/tabilabs/tabi-db/tools/utils"
 )
 
 func DumpIAVLCmd() *cobra.Command {

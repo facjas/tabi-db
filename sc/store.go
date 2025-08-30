@@ -3,12 +3,12 @@ package sc
 import (
 	"fmt"
 
-	"github.com/tabilabs/tabi-db/common/logger"
-	"github.com/tabilabs/tabi-db/common/utils"
-	"github.com/tabilabs/tabi-db/config"
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/sc/memiavl"
-	"github.com/tabilabs/tabi-db/sc/types"
+	"github.com/facjas/tabi-db/common/logger"
+	"github.com/facjas/tabi-db/common/utils"
+	"github.com/facjas/tabi-db/config"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/sc/memiavl"
+	"github.com/facjas/tabi-db/sc/types"
 )
 
 var _ types.Committer = (*CommitStore)(nil)

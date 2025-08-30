@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"path/filepath"
 
-	errorutils "github.com/tabilabs/tabi-db/common/errors"
-	"github.com/tabilabs/tabi-db/common/logger"
-	"github.com/tabilabs/tabi-db/config"
-	"github.com/tabilabs/tabi-db/sc/types"
+	errorutils "github.com/facjas/tabi-db/common/errors"
+	"github.com/facjas/tabi-db/common/logger"
+	"github.com/facjas/tabi-db/config"
+	"github.com/facjas/tabi-db/sc/types"
 )
 
 // exportBufferSize is the number of nodes to buffer in the exporter. It improves throughput by

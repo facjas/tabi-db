@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	"github.com/cockroachdb/pebble"
-	"github.com/tabilabs/tabi-db/ss/types"
+	"github.com/facjas/tabi-db/ss/types"
 	"golang.org/x/exp/slices"
 )
 

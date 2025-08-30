@@ -5,9 +5,9 @@ import (
 	"sync"
 
 	"github.com/cosmos/iavl"
+	"github.com/facjas/tabi-db/config"
+	"github.com/facjas/tabi-db/ss/types"
 	"github.com/stretchr/testify/suite"
-	"github.com/tabilabs/tabi-db/config"
-	"github.com/tabilabs/tabi-db/ss/types"
 	"golang.org/x/exp/slices"
 )
 

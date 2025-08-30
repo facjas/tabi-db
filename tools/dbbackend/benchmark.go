@@ -10,9 +10,9 @@ import (
 	"time"
 
 	"github.com/cosmos/iavl"
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/ss/types"
-	"github.com/tabilabs/tabi-db/tools/utils"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/ss/types"
+	"github.com/facjas/tabi-db/tools/utils"
 )
 
 // writeToDBConcurrently generates random write load against the db

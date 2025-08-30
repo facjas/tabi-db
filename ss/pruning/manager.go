@@ -5,8 +5,8 @@ import (
 	"math/rand"
 	"time"
 
-	"github.com/tabilabs/tabi-db/common/logger"
-	"github.com/tabilabs/tabi-db/ss/types"
+	"github.com/facjas/tabi-db/common/logger"
+	"github.com/facjas/tabi-db/ss/types"
 )
 
 type Manager struct {

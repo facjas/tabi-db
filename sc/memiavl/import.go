@@ -8,8 +8,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/sc/types"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/sc/types"
 )
 
 var (

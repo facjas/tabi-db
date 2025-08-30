@@ -5,11 +5,11 @@ import (
 	"errors"
 	"testing"
 
+	errorutils "github.com/facjas/tabi-db/common/errors"
+	"github.com/facjas/tabi-db/common/logger"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/sc/types"
 	"github.com/stretchr/testify/require"
-	errorutils "github.com/tabilabs/tabi-db/common/errors"
-	"github.com/tabilabs/tabi-db/common/logger"
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/sc/types"
 )
 
 func TestSnapshotEncodingRoundTrip(t *testing.T) {

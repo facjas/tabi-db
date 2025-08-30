@@ -9,8 +9,8 @@ import (
 
 	ics23 "github.com/confio/ics23/go"
 	"github.com/cosmos/iavl"
-	"github.com/tabilabs/tabi-db/common/utils"
-	"github.com/tabilabs/tabi-db/sc/types"
+	"github.com/facjas/tabi-db/common/utils"
+	"github.com/facjas/tabi-db/sc/types"
 	dbm "github.com/tendermint/tm-db"
 )
 

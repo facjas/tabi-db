@@ -7,10 +7,10 @@ import (
 	"path/filepath"
 	"time"
 
-	errorutils "github.com/tabilabs/tabi-db/common/errors"
-	"github.com/tabilabs/tabi-db/common/logger"
-	"github.com/tabilabs/tabi-db/proto"
-	"github.com/tabilabs/tabi-db/stream/types"
+	errorutils "github.com/facjas/tabi-db/common/errors"
+	"github.com/facjas/tabi-db/common/logger"
+	"github.com/facjas/tabi-db/proto"
+	"github.com/facjas/tabi-db/stream/types"
 	"github.com/tidwall/wal"
 )
 

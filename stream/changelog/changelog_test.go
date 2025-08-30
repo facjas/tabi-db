@@ -7,9 +7,9 @@ import (
 	"testing"
 
 	"github.com/cosmos/iavl"
+	"github.com/facjas/tabi-db/common/logger"
+	"github.com/facjas/tabi-db/proto"
 	"github.com/stretchr/testify/require"
-	"github.com/tabilabs/tabi-db/common/logger"
-	"github.com/tabilabs/tabi-db/proto"
 	"github.com/tidwall/wal"
 )
 

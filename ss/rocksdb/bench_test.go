@@ -6,9 +6,9 @@ package rocksdb
 import (
 	"testing"
 
-	"github.com/tabilabs/tabi-db/config"
-	sstest "github.com/tabilabs/tabi-db/ss/test"
-	"github.com/tabilabs/tabi-db/ss/types"
+	"github.com/facjas/tabi-db/config"
+	sstest "github.com/facjas/tabi-db/ss/test"
+	"github.com/facjas/tabi-db/ss/types"
 )
 
 func BenchmarkDBBackend(b *testing.B) {

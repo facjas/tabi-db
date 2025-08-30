@@ -3,7 +3,7 @@ package types
 import (
 	"io"
 
-	"github.com/tabilabs/tabi-db/proto"
+	"github.com/facjas/tabi-db/proto"
 )
 
 // StateStore is a versioned, embedded Key-Value Store,
